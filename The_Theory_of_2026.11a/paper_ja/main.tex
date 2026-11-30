@@ -1,1 +1,38 @@
 
+\documentclass[11pt,a4paper]{ltjsreport}
+\usepackage{luatexja}
+\usepackage{amsmath,amssymb,amsthm,amsfonts}
+\usepackage{physics}
+\usepackage{geometry}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\geometry{margin=25mm}
+
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{definition}[theorem]{定義}
+\newtheorem{proposition}[theorem]{命題}
+
+\title{\textbf{The Theory of 2026.11a（日本語版）：\\ $\mathbb{C}^3$ 上の複素幾何と三重ゼータ関数から創発する時空・素粒子・宇宙進化の統一理論}}
+\author{富田 正人（Masato Tomita）}
+\date{2026年11月}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+リーマン予想の証明および量子情報的純粋重力の定式化に触発され、我々はここに『The Theory of 2026.11a』を提出する。本理論は、$(3+1)$ 次元ローレンツ時空、標準模型のゲージ構造と世代構造、ダークマター、そして宇宙の進化史が、複素幾何学と素数数論という単一の第一原理から同時に創発する自己完結型の基礎物理体系である。あらかじめ存在する実数多様体という従来のパラダイムを逆転させ——さらに超弦理論の余剰6次元を「コンパクト化された空間次元」ではなく「3次元複素空間 $\mathbb{C}^3$ が本来持つ6つの実自由度」として再解釈することで——我々は三重ゼータ関数 $\zeta_3(s_1, s_2, s_3)$ と $S$-モジュラー不変性（$\tau \leftrightarrow -1/\tau$）に支配されるプレ幾何学的マスターハミルトニアン $\hat{H}$ を $\mathbb{C}^3$ 上に定式化する。モジュラー対称性は標的空間のT双対性（$R_H \leftrightarrow \ell_s^2 / R_H$）と漸近的ボソン・フェルミオン状態数バランス（$N_B = N_F$）を必然的に導き、共変BCJ二重コピー核と連動して1ループのワイル・トレース異常を完全に相殺する。アダマール繰り込みと量子ヌルエネルギー条件（QNEC）は量子相対エントロピーの厳密な正値性（$S_{\mathrm{rel}} > 0$）を確立し、不可逆な時間の矢を維持するための最小かつ異常のない「時間の錨（Temporal Anchor）」として標準模型ゲージ群 $SU(3)_c \times SU(2)_L \times U(1)_Y$ を一意に選択する。真空選択は2段階変分原理によって行われ、第1段階のモジュラー対称性が許容軌道を離散化し、第2段階の最小情報作用原理が長寿命の準安定真空を選択することで、微細構造定数（$\alpha^{-1} \approx 137.036$）、陽子・電子質量比（$m_p/m_e \approx 1836.15$）、強いCP位相（$\theta_{\mathrm{QCD}} = 0$）、および宇宙定数（$\rho_\Lambda \approx 10^{-122} M_P^4$）を動力学的にロックする。さらに、ゼータ零点位相の共鳴に触媒されたコールマン・デ・ルチア型量子トンネル効果により、正の曲率を持つ時間のない偽の真空から負の曲率を持つモジュラープラトーへと泡が核生成されることで時間の矢が点火し、スローロール・インフレーション（$N \approx 60, n_s \approx 0.965, r \approx 0.0035$）、磁気モノポールの希釈、レプトジェネシス（$\eta_B \sim 6.1 \times 10^{-10}$ による反物質の消失）、非対称ダークマター（$\Omega_{\mathrm{DM}}/\Omega_b \approx 5.38$）、$\zeta_3$ の深さ3順序に基づくクォーク・レプトン質量階層、そして観測と一致する宇宙の晴れ上がり時刻（$t_{\mathrm{rec}} \approx 3.78 \times 10^5$ 年）が一貫して導出される。すべての主要定理は証明支援系 Lean 4 によって機械検証されている。
+\end{abstract}
+
+\tableofcontents
+
+\input{chapters/chapter01}
+\input{chapters/chapter02}
+\input{chapters/chapter03}
+\input{chapters/chapter04}
+\input{chapters/chapter05}
+\input{chapters/chapter06}
+\input{chapters/chapter07}
+\input{chapters/chapter08}
+
+\end{document}
