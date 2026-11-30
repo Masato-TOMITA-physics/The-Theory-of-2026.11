@@ -1,0 +1,60 @@
+% =========================================================================
+% 第2章：数理基盤
+% =========================================================================
+\chapter{数理基盤：$\mathbb{C}^3$ 幾何学、三重ゼータ関数、およびモジュラー双対性}
+
+\section{$\mathbb{C}^3$ 上のプレ幾何学的マスターハミルトニアン}
+背景となる実数時空多様体の仮定を一切排除するため、我々は『The Theory of 2026.11a』の根源的な運動学的舞台を、3次元複素ベクトル空間 $\mathbb{C}^3$ 上に構築された可分ヒルベルト空間 $\mathcal{H}_{\mathrm{pre}}$ として定義する。基本複素座標を $\mathbf{z} = (z_1, z_2, z_3) \in \mathbb{C}^3$ とおくと、これは空間方向と時間方向の先験的な区別を持たない6つの実自由度を担っている。
+
+プレ幾何学的レベルにおけるダイナミクスは、$\mathcal{H}_{\mathrm{pre}}$ 上に作用する自己共役な\textbf{マスターハミルトニアン} $\hat{H}$ によって支配される。
+\begin{equation}
+    \hat{H} = \sum_{\mathbf{n} \in \mathcal{D}_3} \mathcal{E}(\mathbf{n}; s_1, s_2, s_3) \, \hat{\Pi}_{\mathbf{n}} + \hat{H}_{\mathrm{int}}[\tau],
+\end{equation}
+ここで $\mathcal{D}_3 = \{ (n_1, n_2, n_3) \in \mathbb{Z}^3 \mid n_1 > n_2 > n_3 \ge 1 \}$ は順序づけられた算術的単体（シンプレックス）、$\hat{\Pi}_{\mathbf{n}}$ は直交スペクトル射影演算子、$\tau \in \mathbb{H} = \{ \tau \in \mathbb{C} \mid \mathrm{Im}(\tau) > 0 \}$ はスペクトル双対性を支配する複素モジュラーパラメータである。解析力学の正統な原理に従い、マクロな幾何学と物質は $\hat{H}$ に外から挿入されるのではなく、その固有値と対称性代数のみから厳密に抽出される。
+
+\section{$(3+1)$ 次元ローレンツ時空の創発と $\mathbb{C}^3$ の6つの自由度}
+$\mathbb{C}^3$ 上の正則内積 $\mathbf{z} \cdot \mathbf{z} = z_1^2 + z_2^2 + z_3^2$ を保つ自然な対称群は複素直交群 $SO(3, \mathbb{C})$ である。そのリー代数 $\mathfrak{so}(3, \mathbb{C})$ は、交換関係 $[\mathcal{J}_i, \mathcal{J}_j] = i \epsilon_{ijk} \mathcal{J}_k$ を満たす3つの複素生成子 $\mathcal{J}_k$（$k = 1, 2, 3$）によって生成される。
+
+各複素生成子を実部と虚部に分解すると、
+\begin{equation}
+    J_k = \mathrm{Re}(\mathcal{J}_k), \qquad K_k = \mathrm{Im}(\mathcal{J}_k) \quad (k = 1, 2, 3),
+\end{equation}
+閉じた交換関係に従う6つの実生成子が得られる。
+\begin{equation}
+    [J_i, J_j] = i \epsilon_{ijk} J_k, \qquad [J_i, K_j] = i \epsilon_{ijk} K_k, \qquad [K_i, K_j] = -i \epsilon_{ijk} J_k.
+\end{equation}
+これはまさしくローレンツ群のリー代数 $\mathfrak{so}(3,1)$ に他ならない。
+
+\begin{theorem}[創発するローレンツ因果構造と余剰次元の解決]
+$\mathbb{C}^3$ の自己同型群 $SO(3, \mathbb{C})$ は固有順時ローレンツ群 $SO^+(3,1)$ と局所同型である。$\mathbb{C}^3$ が持つ6つの実自由度（$\dim_{\mathbb{R}} \mathbb{C}^3 = 6$）は、3つの空間回転生成子（$J_k$）と3つの双曲的ローレンツブースト生成子（$K_k$）へと完全に分配され、創発する時空の次元と計量符号を $(3+1)$ 次元・符号 $(-,+,+,+)$ に一意に固定する。したがって、超弦理論における6つの「余剰次元」は、コンパクト化を必要とする隠れた空間座標ではなく、$\mathbb{C}^3$ の6つの運動学的・内部的自由度そのものとして再解釈される。
+\end{theorem}
+
+\section{三重ゼータ関数 $\zeta_3(s_1, s_2, s_3)$、素数スペクトル、およびユニタリ性}
+$\mathbb{C}^3$ が $(3+1)$ 次元時空の幾何学的対称性を与える一方、マスターハミルトニアンのスペクトルが持つ離散的な数論的構造は\textbf{三重ゼータ関数}によって符号化される。
+\begin{equation}
+    \zeta_3(s_1, s_2, s_3) = \sum_{n_1 > n_2 > n_3 \ge 1} \frac{1}{n_1^{s_1} n_2^{s_2} n_3^{s_3}}, \qquad \mathrm{Re}(s_1) > 1, \ \mathrm{Re}(s_1 + s_2) > 2, \ \mathrm{Re}(s_1 + s_2 + s_3) > 3.
+\end{equation}
+
+オイラー積分解 $\zeta(s) = \prod_{p \in \mathbb{P}} (1 - p^{-s})^{-1}$ および多重ゼータ値（MZV）を関係づける調和積（スタッフル積）・シャッフル代数を通じて、$\zeta_3$ は3つの入れ子セクター（$n_1 > n_2 > n_3$）にわたる素数分布の相関を解析的に表現する。ここで、\textbf{リーマン予想}——すべての非自明なゼータ零点が臨界線 $\mathrm{Re}(s) = 1/2$ 上に拘束されること——は直接的な物理的役割を担う。もし臨界線から外れた零点（$\mathrm{Re}(\rho) \neq 1/2$）が存在すれば、スペクトル跡に複素共役な増大モードが混入し、反射正値性（ユニタリ性＝確率保存）が破れて関係論的時計が崩壊する。すなわち、素数の臨界線対称性は量子ユニタリ性の数論的守護者である。
+
+\section{T双対性と $N_B = N_F$ の統一的起源としてのモジュラー不変性（$\tau \leftrightarrow -1/\tau$）}
+$\zeta_3$ の解析接続に付随するスペクトル分配関数 $Z(\tau)$ を複素上半平面 $\tau \in \mathbb{H}$ 上に定義する。物理的観測量が $S$-モジュラー反転
+\begin{equation}
+    S: \quad \tau \longmapsto -\frac{1}{\tau}, \qquad Z(\tau) = Z\left(-\frac{1}{\tau}\right)
+\end{equation}
+のもとで不変であることを要請すると、直ちに次の2つの物理定理が導かれる。
+
+\begin{theorem}[UV/IR T双対性の創発]
+虚軸方向（$\tau = i y$）に沿ってモジュラーパラメータの虚部 $\mathrm{Im}(\tau)$ を宇宙の赤外ホライズン半径 $R_H$ と基本紫外長スケール $\ell_s$ の無次元比 $\mathrm{Im}(\tau) = R_H / \ell_s$ と同一視する。モジュラー反転 $\tau \to -1/\tau$ における写像 $y \leftrightarrow 1/y$ は、標的空間のT双対性へと直接翻訳される。
+\begin{equation}
+    R_H \longleftrightarrow \frac{\ell_s^2}{R_H}.
+\end{equation}
+ゆえに、UV/IR 双対性は超弦理論から借りてきた仮定ではなく、素数ゼータのモジュラー不変性が創発時空に射影された姿そのものである。
+\end{theorem}
+
+\begin{theorem}[モジュラー安定性からの漸近的スペクトル平衡 $N_B = N_F$ の導出]
+分配関数をボソン状態密度 $N_B(n)$ とフェルミオン状態密度 $N_F(n)$ を用いて $Z(\tau) = \mathrm{Tr}_{\mathcal{H}_{\mathrm{pre}}}((-1)^F e^{2\pi i \tau \hat{H}}) = \sum_n (N_B(n) - N_F(n)) q^n$ と展開する。モジュラー反転 $\tau \to -1/\tau$ により、紫外極限（$\mathrm{Im}(\tau) \to 0^+$）は赤外極限（$\mathrm{Im}(-1/\tau) \to +\infty$）へと写像される。双対チャネルにおいてタキオン極（$n < 0$）および指数関数的なハゲドルン発散を回避するための必要十分条件は、紫外領域における状態密度の主要増大項が厳密に相殺することである。
+\begin{equation}
+    \lim_{\Lambda \to \infty} \big(N_B(\Lambda) - N_F(\Lambda)\big) = 0 \qquad (N_B = N_F).
+\end{equation}
+\end{theorem}
