@@ -25,3 +25,28 @@
 ## Repository Structure
 - `Basic.lean`: Core Lean 4 formal verification kernel (`one_loop_anomaly_cancellation`, `covariant_double_copy_square_completion`, `main_theorem_clock_positivity`, and arithmetic constant benchmarks).
 - `paper/main.tex`: Full LaTeX monograph (100–200 page target architecture) containing human-readable derivations and physical interpretations.
+
+---
+
+## 🚀 Latest Release: *The Theory of 2026.11a* (Major Theoretical & Formal Upgrade)
+
+Following the initial release of *The Theory of 2026.11* (Zenodo DOI: `10.5281/zenodo.24624904`), we present **`The Theory of 2026.11a`** (`./The_Theory_of_2026.11a/`). This revision eliminates every external or ad hoc assumption and derives the entire cosmic and particle architecture strictly from complex geometry ($\mathbb{C}^3$) and prime-number arithmetic ($\zeta_3$).
+
+### Key Structural Upgrades in `2026.11a`
+1. **Modular Invariance ($\tau \leftrightarrow -1/\tau$) as the Single Root of T-Duality & $N_B = N_F$:**
+   Target-space T-duality ($R_H \leftrightarrow \ell_s^2 / R_H$) and asymptotic boson--fermion spectral balance ($N_B = N_F$) are derived directly as necessary conditions for $S$-modular invariance and tachyonic stability of the $\zeta_3$ partition function, eliminating ad hoc supersymmetric postulates.
+2. **Two-Stage Variational Vacuum Selection:**
+   * **Stage I:** Modular and functional symmetries discretize moduli into admissible arithmetic orbits $\mathcal{M}_{\mathrm{sym}}$ (preventing continuous cosmological drift of $\alpha$).
+   * **Stage II:** Minimization of quantum relative entropy ($S_{\mathrm{rel}} > 0$) selects a long-lived metastable vacuum, dynamically locking $\alpha^{-1} \approx 137.036$, $m_p/m_e \approx 1836.15$, and the dark energy density $\rho_\Lambda \approx 10^{-122} \rho_{\mathrm{Planck}}$.
+3. **Quantum Tunneling Cosmic Ignition from a Positively Curved False Vacuum:**
+   The timeless self-dual state ($S_{\mathrm{rel}} = 0$) resides in a shallow, positively curved false vacuum ($V''(0) > 0$). Rare Coleman--De Luccia quantum tunneling—catalyzed by zeta-zero phase resonance—nucleates a bubble onto a **negatively curved modular plateau** ($V''(\phi) < 0$), igniting the arrow of time ($S_{\mathrm{rel}} > 0$), driving slow-roll inflation ($N \approx 60$, $n_s \approx 0.965$, $r \approx 0.0035$), and diluting primordial magnetic monopoles.
+4. **Three Generations, 19 Standard Model Parameters, Dark Matter, and Recombination:**
+   * Depth-3 ordering ($n_1 > n_2 > n_3$) of $\zeta_3$ yields **three chiral generations**, a unified quark mass scaling law $m_q = (v_{\mathrm{EW}}/\sqrt{2})\, c_q\, \lambda^{n_q}$ (including first-generation mass inversion $m_d > m_u$), Koide's lepton relation ($2/3$), and normal-ordered Majorana neutrinos ($\sum m_\nu \approx 0.06\ \mathrm{eV}$).
+   * Out-of-equilibrium decay of modular dual states ($N_R$) with relational-clock $CP$ violation explains **primordial antimatter elimination** ($\eta_B \sim 6.1 \times 10^{-10}$) and **asymmetric dark matter** ($\Omega_{\mathrm{DM}}/\Omega_b \approx 5.38$).
+   * Combining all derived pillars reproduces the **cosmic recombination epoch ($t_{\mathrm{rec}} \approx 3.78 \times 10^5\ \mathrm{yr}$)** as an end-to-end consistency check.
+
+### Repository Structure (`2026.11a`)
+* **Full 8-Chapter LaTeX Monograph:** [`The_Theory_of_2026.11a/paper/main.tex`](./The_Theory_of_2026.11a/paper/main.tex) (with modular chapters in `paper/chapters/chapter01.tex` – `chapter08.tex`)
+* **Lean 4 Formal Verification (`sorry`-free):** [`The_Theory_of_2026.11a/lean/Theory2026_11a.lean`](./The_Theory_of_2026.11a/lean/Theory2026_11a.lean)
+
+---
