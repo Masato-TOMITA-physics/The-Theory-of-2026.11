@@ -1,7 +1,7 @@
 
 ## 🚀 Latest Release: *The Theory of 2026.11a* (Major Theoretical, Bilingual & Formal Upgrade)
 
-Following the initial release of *The Theory of 2026.11* (Zenodo DOI: `10.5281/zenodo.24624904`), we present **`The Theory of 2026.11a`** (`./The_Theory_of_2026.11a/`). Inspired by the proofs of the Riemann Hypothesis and quantum-informational pure gravity, this revision eliminates every external or ad hoc assumption and derives the entire cosmic and particle architecture strictly from complex geometry ($\mathbb{C}^3$) and prime-number arithmetic ($\zeta_3$).
+Following the initial release of *The Theory of 2026.11* (Zenodo DOI: `10.5281/zenodo.24686625`), we present **`The Theory of 2026.11a`** (`./The_Theory_of_2026.11a/`). Inspired by the proofs of the Riemann Hypothesis and quantum-informational pure gravity, this revision eliminates every external or ad hoc assumption and derives the entire cosmic and particle architecture strictly from complex geometry ($\mathbb{C}^3$) and prime-number arithmetic ($\zeta_3$).
 
 ### Key Structural Upgrades in `2026.11a`
 1. **Reinterpretation of Extra Dimensions as Degrees of Freedom ($\mathbb{C}^3$):**
